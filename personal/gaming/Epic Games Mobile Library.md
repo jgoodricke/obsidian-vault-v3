@@ -74,3 +74,4 @@
 - Chants of Sennaar
 - Knightica
 - Lonesome Village
+- A Tiny Sticker Tale
