@@ -9,7 +9,7 @@
 	- [ ] breaking-bad
 	- [ ] caroline-skyline
 	- [x] *city-783*
-	- [ ] deckard
+	- [x] deckard
 	- [ ] dispatch
 	- [ ] dracula-reborn
 	- [ ] dune
@@ -52,7 +52,8 @@
 	- [ ] breaking-bad;
 	- [ ] caroline-skyline
 	- [x] *city-783*
-	- [ ] *deckard*
+	- [ ] deckard
+		- [ ] Fix the padding issues with the Wayland menus.
 	- [ ] dispatch
 	- [ ] dracula-reborn
 	- [ ] dune
