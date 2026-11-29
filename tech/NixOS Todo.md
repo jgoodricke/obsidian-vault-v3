@@ -45,14 +45,14 @@
 - [x] Update the Vim config to more closely match
 - [ ] Visual Test and Fix Themes
 	- [ ] 01
-	- [ ] awakening
+	- [ ] *awakening*
 	- [ ] batman
 	- [ ] biscuit-de-mar-dark
 	- [ ] bloom-protocol
-	- [ ] breaking-bad
+	- [ ] breaking-bad;
 	- [ ] caroline-skyline
 	- [ ] *city-783*
-	- [ ] deckard
+	- [ ] *deckard*
 	- [ ] dispatch
 	- [ ] dracula-reborn
 	- [ ] dune
@@ -70,9 +70,9 @@
 	- [x] last-call
 		- [x] Re-apply the background color
 	- [ ] lumon
-	- [ ] monolith
+	- [x] monolith
 		- [x] Re-apply the background color
-		- [ ] Re-adde frosted glass effect.
+		- [x] Re-adde frosted glass effect.
 	- [ ] noir
 	- [ ] *phosphor-os*
 	- [ ] pinup
