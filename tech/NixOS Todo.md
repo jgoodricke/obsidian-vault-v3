@@ -8,7 +8,7 @@
 	- [ ] bloom-protocol
 	- [ ] breaking-bad
 	- [ ] caroline-skyline
-	- [ ] *city-783*
+	- [x] *city-783*
 	- [ ] deckard
 	- [ ] dispatch
 	- [ ] dracula-reborn
@@ -51,19 +51,19 @@
 	- [ ] bloom-protocol
 	- [ ] breaking-bad;
 	- [ ] caroline-skyline
-	- [ ] *city-783*
+	- [x] *city-783*
 	- [ ] *deckard*
 	- [ ] dispatch
 	- [ ] dracula-reborn
 	- [ ] dune
 	- [ ] dune-messiah
 	- [ ] eldritch
-	- [ ] *event-horizon*
+	- [ ] event-horizon
 	- [ ] flat-dracula
 	- [ ] florida-man
 	- [ ] ghosts-i
 	- [ ] grimdark-solarized
-	- [ ] *hex*
+	- [ ] hex
 	- [ ] hinterlands
 	- [ ] killer-klownz
 	- [ ] kings
