@@ -337,12 +337,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "tech/Professional Development/Rust/Rust Book.md",
+                "file": "job/ShapingChange/Ros Cardinal TODO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rust Book"
+              "title": "Ros Cardinal TODO"
             }
           },
           {
@@ -359,8 +359,7 @@
               "title": "4-Week Personal Wellbeing Plan"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -423,8 +422,8 @@
           "type": "all-properties",
           "state": {
             "sortOrder": "frequency",
-            "showSearch": false,
-            "searchQuery": ""
+            "showSearch": true,
+            "searchQuery": "1HW"
           },
           "icon": "lucide-archive",
           "title": "All properties"
@@ -441,7 +440,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "5ddcbb43d961d2cf",
@@ -508,9 +507,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "bbe41ee40e5052ac",
+  "active": "53cbe7c3c9204bc0",
   "lastOpenFiles": [
     "tech/Professional Development/Rust/Rust Book.md",
+    "personal/gaming/Fallout4/Fallout 4 Mods.md",
     "personal/4-Week Personal Wellbeing Plan.md",
     "personal/Plan.md",
     "personal/Chats/Plan.md",
@@ -535,7 +535,6 @@
     "AI/llm-prompts/code-review.md",
     "AI/llm-prompts/Simplify Ticket.md",
     "tech/Useful Tools.md",
-    "job/webres/Focus Machinery/Meetings/2026-11-11 - MCP Server and GrokBot.md",
     "job/webres/CybSec/Meetings",
     "job/webres/CybSec",
     "Legal/2026-07-19 Builders Dispute/intake form/supporting-photographs/9. External concrete paving cracks and separation from brickwork/frontyard-2.jpg",
