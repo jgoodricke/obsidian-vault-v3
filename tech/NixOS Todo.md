@@ -33,7 +33,7 @@
 	- [x] retro-82
 	- [x] sakura-mochi
 		- [x] Fix the issues
-	- [ ] scooby-doo
+	- [ ] *scooby*-doo
 	- [ ] the-black-pharaoh
 	- [x] the-loop
 	- [ ] the-navigator
@@ -51,9 +51,9 @@
 	- [ ] bloom-protocol
 	- [ ] breaking-bad;
 	- [ ] caroline-skyline
-	- [x] *city-783*
-	- [ ] *deckard*
-		- [ ] Fix the padding issues with the Wayland menus.
+	- [x] city-783
+	- [x] deckard
+		- [x] Fix the padding issues with the Wayland menus.
 	- [ ] dispatch
 	- [ ] dracula-reborn
 	- [ ] dune
