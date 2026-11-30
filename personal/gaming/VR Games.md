@@ -15,7 +15,7 @@
 - Stalker 2
 - Forever Skies
 - Fate of the Galaxy
-- Cloudpunk (wait for 6)
+- Cloudpunk (wait for 6DOF)
 
 ## Playing
 - SP - Quest
