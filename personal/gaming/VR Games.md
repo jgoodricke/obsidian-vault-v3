@@ -1,5 +1,7 @@
-# check out
-
+# To Add
+- Mirrors Edge (wait for better VR mod)
+- Mirror's Edge Catylist (wait for better VR mod)
+- These: 
 
 ## Playing
 - SP - Quest
