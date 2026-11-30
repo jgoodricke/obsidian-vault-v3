@@ -17,6 +17,11 @@
 - Fate of the Galaxy
 - Cloudpunk (wait for 6DOF)
 
+
+## VR Emulators
+- Venture Quest Emulator
+- # WinlatorXR
+
 ## Playing
 - SP - Quest
 	- Doom
