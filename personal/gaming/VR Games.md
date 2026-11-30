@@ -20,7 +20,7 @@
 
 ## VR Emulators
 - Venture Quest Emulator
-- # WinlatorXR
+- WinlatorXR
 
 ## Playing
 - SP - Quest
