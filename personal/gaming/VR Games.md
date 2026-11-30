@@ -1,7 +1,10 @@
 # To Add
 - Mirrors Edge (wait for better VR mod)
 - Mirror's Edge Catylist (wait for better VR mod)
-- These: 
+- These: https://www.youtube.com/watch?v=6sDvHXDF1yM&list=PLVp_mWwPt7s6UoSqJ8ENVYuhw7T_qmZMi&index=3
+- Star Wars Galactic Racer
+- Dead Space
+- 
 
 ## Playing
 - SP - Quest
