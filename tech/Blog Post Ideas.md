@@ -4,4 +4,4 @@
 	- Yudkowski's Terrible book
 	- The problem with rationalist philosophy
 	- The Zizians and the dark side of rationalism
-- ChatGPT isn't Skynet, it's Mr Meeseks
+- ChatGPT isn't Skynet, it's Mr Meeseks.
