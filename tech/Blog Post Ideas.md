@@ -1,0 +1,7 @@
+- Why I Love Omarchy
+- Why I'm Leaving Omarchy
+- Rationalists
+	- Yudkowski's Terrible book
+	- The problem with rationalist philosophy
+	- The Zizians and the dark side of rationalism
+- ChatGPT isn't Skynet, it's Mr Meeseks
