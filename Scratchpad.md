@@ -1,29 +1,12 @@
+## Phone Todo
+- [ ] Set up wallet
+	- [ ] Add ING Card
+	- [ ] Add Woolworths Rewards card.
+	- [ ] Set up Termux
+
+
 https://www.bobjane.com.au/products/pirelli-scorpion-235-55r19-101t-eco-ev-pio3564100
 
-## Bundle Games
-### Bundle 1 - $23.70
-- Homeworld: Vast Reaches 0.73
-- Z.O.N.A: Origin 0.72
-- Z.O.N.A Project X VR 0.82
-- A Rogue Escape: 3.94
-Maybe
-- Star Trek: Infection 6.56
-Nope
-- Layers of Fear VR
-- Blair Witch VR
-### Bundle 2 - $34.77 
-- Yes 
-	- I AM YOUR BEAST VR - $8.77
-	- VRacer Hoverbike 11.77
-	- WRATH: Aeon of Ruin VR - Brutal Edition 1.64
-	- Roboquest VR - 11.56
-- Maybe
-	- Surviving Mars: Pioneer - 10.25
-	- Genotype - 8.64
-	- RAGER 5.74
-- No 
-	- Out of Sight VR
-	- Audio Trip
 
 ## PTV Complaint Number
  2026/211191
