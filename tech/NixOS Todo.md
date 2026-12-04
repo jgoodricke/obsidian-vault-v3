@@ -2,7 +2,7 @@
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
 	- [x] 01
-	- [ ] awakening
+	- [x] awakening
 	- [ ] batman
 	- [ ] biscuit-de-mar-dark
 	- [ ] bloom-protocol
