@@ -1,7 +1,7 @@
 ## NixOS Todo
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
-	- [ ] 01
+	- [x] 01
 	- [ ] awakening
 	- [ ] batman
 	- [ ] biscuit-de-mar-dark
@@ -20,7 +20,7 @@
 	- [ ] florida-man
 	- [ ] ghosts-i
 	- [ ] grimdark-solarized
-	- [ ] *hex*
+	- [x] *hex*
 	- [ ] hinterlands
 	- [ ] killer-klownz
 	- [ ] kings
