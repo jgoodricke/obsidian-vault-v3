@@ -15,7 +15,7 @@
 	- [ ] dune
 	- [ ] dune-messiah
 	- [ ] eldritch
-	- [ ] *event-horizon*
+	- [x] *event-horizon*
 	- [ ] flat-dracula
 	- [ ] florida-man
 	- [ ] ghosts-i
