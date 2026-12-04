@@ -33,7 +33,7 @@
 	- [x] retro-82
 	- [x] sakura-mochi
 		- [x] Fix the issues
-	- [ ] *scooby*-doo
+	- [ ] scooby-doo
 	- [ ] the-black-pharaoh
 	- [x] the-loop
 	- [ ] the-navigator
