@@ -28,7 +28,7 @@
 	- [ ] lumon
 	- [x] monolith
 	- [ ] noir
-	- [ ] *phosphor-os*
+	- [x] *phosphor-os*
 	- [ ] pinup
 	- [x] retro-82
 	- [x] sakura-mochi
