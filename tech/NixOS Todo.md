@@ -1,8 +1,8 @@
 ## NixOS Todo
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
-	- [ ] 01
-	- [ ] awakening
+	- [x] 01
+	- [x] awakening
 	- [ ] batman
 	- [ ] biscuit-de-mar-dark
 	- [ ] bloom-protocol
@@ -75,7 +75,11 @@
 		- [x] Re-apply the background color
 		- [x] Re-adde frosted glass effect.
 	- [ ] noir
-	- [ ] *phosphor-os*
+	- [ ] phosphor-os
+		- [ ] Add opache glass background.
+		- [ ] Re-add dividers to the waybar.
+		- [ ] Add the icon for the RAM and CPU usage, across all themes.
+		- [ ] Update the expand icon.
 	- [ ] pinup
 	- [x] retro-82
 	- [x] sakura-mochi
