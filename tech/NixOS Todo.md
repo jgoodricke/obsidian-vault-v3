@@ -80,7 +80,7 @@
 		- [ ] Re-add dividers to the waybar.
 		- [ ] Add the icon for the RAM and CPU usage, across all themes.
 		- [ ] Update the expand icon.
-		- [ ] Decrease the animation.
+		- [ ] Decrease the animation speed.
 	- [ ] pinup
 	- [x] retro-82
 	- [x] sakura-mochi
