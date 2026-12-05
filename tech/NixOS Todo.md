@@ -15,12 +15,12 @@
 	- [ ] dune
 	- [ ] dune-messiah
 	- [ ] eldritch
-	- [ ] *event-horizon*
+	- [x] *event-horizon*
 	- [ ] flat-dracula
 	- [ ] florida-man
 	- [ ] ghosts-i
 	- [ ] grimdark-solarized
-	- [ ] *hex*
+	- [x] *hex*
 	- [ ] hinterlands
 	- [ ] killer-klownz
 	- [ ] kings
