@@ -11,17 +11,25 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- *Aqua Daydream*
 	- *Distance*
 - Novelty
-	- Dune
 	- Event Horizon
 	- The Loop
-	- Dune Messiah
+	  - Last Call
 	- *Last Stop*
 	- *Sakura Vampire*
 	- *Underwater*
-	- Bloom Protocol?
-	- Last Call
-	- Weyland Yutani?
-	- The Black Pharaoh?
+
+- Fun
+	- Deckard
+	- City 783
+	- Phosphor-os
+	- C B R P N K D
+	- Neuromancer
+	- Aonagi
+	- Wayland Yutani
+	- Dune
+	- Dune Messiah
+	- Bloom Protocol
+	- The Black Pharaoh
 ## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
