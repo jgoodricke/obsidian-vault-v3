@@ -1,4 +1,30 @@
-## NixOS Todo
+## Themes I like 
+https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
+- Productivity
+	- The Navigator
+	- Monolith
+	- Retro 82
+	- Sakura Mochi
+	- Gruvbox
+	- *Boreal Prism*
+	- *Tidekeep*
+	- *Aqua Daydream*
+	- *Distance*
+- Novelty
+	- Dune
+	- Caroline Skyline
+	- Event Horizon
+	- The Loop
+	- Dune Messiah
+	- *Last Stop*
+	- *Sakura Vampire*
+	- *Underwater*
+	- Bloom Protocol
+	- Blacula
+	- Last Call
+	- Weyland Yutani
+	- The Black Pharaoh
+## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
 	- [x] 01
