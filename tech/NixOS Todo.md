@@ -8,19 +8,15 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- The Navigator
 	- Monolith
 	- Sakura Mochi
-	- Gruvbox
 	- *Boreal Prism*
-	- *Tidekeep*
 	- *Aqua Daydream*
-	- *Distance*
 - Novelty
 	- Event Horizon
 	- The Loop
 	  - Last Call
-	- *Last Stop*
 	- *Sakura Vampire*
-	- *Underwater*
 - Fun
+	- Awakening
 	- Deckard
 	- City 783
 	- Phosphor-os
@@ -32,6 +28,8 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- Dune Messiah
 	- Bloom Protocol
 	- The Black Pharaoh
+	- *Underwater*
+	- *Distance*
 ## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
