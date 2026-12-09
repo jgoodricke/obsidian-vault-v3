@@ -32,6 +32,10 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- *Distance*
 ## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
+- [ ] Update The Loop Desktop backgrounds with those below:
+	- [ ] https://www.simonstalenhag.se/tftf.html
+	- [ ] https://www.simonstalenhag.se/tftl.html
+	- [ ] https://imgur.com/a/JxOff0y
 - [ ] Align Themes with original Design
 	- [x] 01
 	- [x] awakening
