@@ -1,9 +1,12 @@
 ## Themes I like 
 https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
+- Official
+	- Retro 82
+	- Gruvbox
+	- 
 - Productivity
 	- The Navigator
 	- Monolith
-	- Retro 82
 	- Sakura Mochi
 	- Gruvbox
 	- *Boreal Prism*
@@ -17,7 +20,6 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- *Last Stop*
 	- *Sakura Vampire*
 	- *Underwater*
-
 - Fun
 	- Deckard
 	- City 783
