@@ -1,0 +1,2 @@
+- [ ] Arrange for a roof tiler to inspect the ridge pointing and the opening under the overhang. Ask for written findings, photos and an itemised quote.
+- [ ] Follow up with BPC to confirm the next step for unresolved item 7 and whether the roof opening needs a separate referral.
