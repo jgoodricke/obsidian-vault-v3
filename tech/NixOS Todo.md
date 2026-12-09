@@ -12,7 +12,6 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- *Distance*
 - Novelty
 	- Dune
-	- Caroline Skyline
 	- Event Horizon
 	- The Loop
 	- Dune Messiah
@@ -22,7 +21,7 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- Bloom Protocol?
 	- Last Call
 	- Weyland Yutani?
-	- The Black Pharaoh
+	- The Black Pharaoh?
 ## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
 - [ ] Align Themes with original Design
