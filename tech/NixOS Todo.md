@@ -1,5 +1,41 @@
-## NixOS Todo
+## Themes I like 
+https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
+- Official
+	- Retro 82
+	- Gruvbox
+	- Lumon
+- Productivity
+	- The Navigator
+	- Monolith
+	- Sakura Mochi
+	- *Boreal Prism*
+	- *Aqua Daydream*
+- Novelty
+	- Event Horizon
+	- The Loop
+	  - Last Call
+	- *Sakura Vampire*
+- Fun
+	- Awakening
+	- Deckard
+	- City 783
+	- Phosphor-os
+	- C B R P N K D
+	- Neuromancer
+	- Aonagi
+	- Wayland Yutani
+	- Dune
+	- Dune Messiah
+	- Bloom Protocol
+	- The Black Pharaoh
+	- *Underwater*
+	- *Distance*
+## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
+- [ ] Update The Loop Desktop backgrounds with those below:
+	- [ ] https://www.simonstalenhag.se/tftf.html
+	- [ ] https://www.simonstalenhag.se/tftl.html
+	- [ ] https://imgur.com/a/JxOff0y
 - [ ] Align Themes with original Design
 	- [x] 01
 	- [x] awakening
