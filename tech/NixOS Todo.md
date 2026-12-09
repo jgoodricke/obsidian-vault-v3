@@ -3,7 +3,7 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - Official
 	- Retro 82
 	- Gruvbox
-	- 
+	- Lumon
 - Productivity
 	- The Navigator
 	- Monolith
