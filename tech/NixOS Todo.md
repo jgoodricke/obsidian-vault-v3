@@ -19,10 +19,9 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- *Last Stop*
 	- *Sakura Vampire*
 	- *Underwater*
-	- Bloom Protocol
-	- Blacula
+	- Bloom Protocol?
 	- Last Call
-	- Weyland Yutani
+	- Weyland Yutani?
 	- The Black Pharaoh
 ## NixOS TODO
 - [ ] Add a performance flag, to disable animations.
