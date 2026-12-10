@@ -1,8 +1,6 @@
 {
-  "cssTheme": "",
+  "cssTheme": "Rose Pine Moon",
   "textFontFamily": "Inter",
-  "enabledCssSnippets": [
-    "base16"
-  ],
+  "enabledCssSnippets": [],
   "showRibbon": true
 }
