@@ -1,0 +1,1 @@
+Convert the above grilling session to a $clean-linear-ticket.
