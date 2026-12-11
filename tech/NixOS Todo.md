@@ -3,20 +3,41 @@
 ## Themes I like 
 https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - Official
-	- Retro 82
-	- Gruvbox
+	- Tokyo Night
+	- Catppuccin
 	- Lumon
+	- Ethereal
+	- Everforest
+	- Gruvbox
+	- Miasma
+	- Hackerman
+	- Osaka Jade
+	- Kanagawa
+	- Nord
+	- Matte Black
+	- Vantablack
+	- Ristretto
+	- Retro 82
+	- Flexoki Light
+	- Rose Pine
+	- Catppuccin Latte
+	- White
+	- *Jade Horse*
+	- *Last Horizon*
+	- *Lupine*
+	- *Solitude*
+	- *Starship*
 - Productivity
-	-  Hinterland?
-	- The Navigator
 	- **Monolith**
 	- **Sakura Mochi**
+	-  Hinterland?
+	- The Navigator
 	- *Boreal Prism*
 	- *Aqua Daydream*
 - Novelty
-	- Event Horizon
 	- **The Loop**
 	  - **Last Call**
+	- Event Horizon
 	- *Sakura Vampire*
 - Fun
 	- Awakening
