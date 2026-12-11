@@ -400,6 +400,16 @@
               "icon": "lucide-file",
               "title": "Scratchpad"
             }
+          },
+          {
+            "id": "cb3cbe02f74fca9b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
         "currentTab": 24
@@ -551,16 +561,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "4fac1da60f2fb334",
+  "active": "8f3df682af045c8e",
   "lastOpenFiles": [
+    "personal/gaming/VR Mods.md",
+    "personal/gaming/Elder Scrolls/Skyrim/Skyrim Modlist.md",
     "job/webres/CybSec/Task Notes.md",
     "personal/gaming/Epic Games Mobile Library.md",
     "personal/gaming/VR Games V2.md",
     "Scratchpad.md",
-    "personal/gaming/VR Mods.md",
     "vr gamsz.md",
     "personal/gaming/VR Games.md",
-    "personal/gaming/Elder Scrolls/Skyrim/Skyrim Modlist.md",
     "tech/Professional Development/Rust/Rust Book.md",
     "personal/gaming/Fallout4/Fallout 4 Mods.md",
     "personal/4-Week Personal Wellbeing Plan.md",

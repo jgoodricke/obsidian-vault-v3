@@ -16,6 +16,8 @@
 	 - Bioshock Infinafe
 	 - Bomb Rush Cyberfunk
 	 - Borderlands GOTY Enhanced
+	 - Borderlands 3
+	 - Borderlands: The Pre-Sequel
 	 - Call of Duty (2003) (motion controls)
 	 - Call of Duty 4: Modern Warfare (2007)
 	 - controls)
