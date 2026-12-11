@@ -1,3 +1,5 @@
+
+
 ## Themes I like 
 https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - Official
@@ -5,32 +7,37 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 	- Gruvbox
 	- Lumon
 - Productivity
+	-  Hinterland?
 	- The Navigator
-	- Monolith
-	- Sakura Mochi
+	- **Monolith**
+	- **Sakura Mochi**
 	- *Boreal Prism*
 	- *Aqua Daydream*
 - Novelty
 	- Event Horizon
-	- The Loop
-	  - Last Call
+	- **The Loop**
+	  - **Last Call**
 	- *Sakura Vampire*
 - Fun
 	- Awakening
 	- Deckard
 	- City 783
 	- Phosphor-os
-	- C B R P N K D
-	- Neuromancer
-	- Aonagi
 	- Wayland Yutani
 	- Dune
 	- Dune Messiah
 	- Bloom Protocol
 	- The Black Pharaoh
+	- Kings
 	- *Underwater*
 	- *Distance*
+	- *Velum*
+	- *C B R P N K D*
+	- *Neuromancer*
+	- *Aonagi*
 ## NixOS TODO
+- [ ] Cut down on the number of themes.
+- [ ] Apply the hover state changes from Monolith to the other themes.
 - [ ] Add a performance flag, to disable animations.
 - [ ] Update The Loop Desktop backgrounds with those below:
 	- [ ] https://www.simonstalenhag.se/tftf.html
