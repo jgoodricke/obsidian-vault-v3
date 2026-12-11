@@ -111,12 +111,7 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 		- [x] Re-apply the background color
 		- [x] Re-adde frosted glass effect.
 	- [ ] noir
-	- [ ] phosphor-os
-		- [ ] Add opache glass background.
-		- [ ] Re-add dividers to the waybar.
-		- [ ] Add the icon for the RAM and CPU usage, across all themes.
-		- [ ] Update the expand icon.
-		- [ ] Decrease the animation speed.
+	- [ ] *phosphor-os*
 	- [ ] pinup
 	- [x] retro-82
 	- [x] sakura-mochi

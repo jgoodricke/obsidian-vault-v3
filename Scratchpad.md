@@ -1,3 +1,18 @@
+## Books to Check
+Listen to Artificial Intimacy by Sherry Turkle on Audible. https://www.audible.com.au/pd/B0H758ZHN3?source_code=ASSORAP0511160007
+
+Listen to The Nerd Reich by Gil Durán on Audible. https://www.audible.com.au/pd/B0G6FH45HT?source_code=ASSORAP0511160007
+
+Listen to How They Get You by Chris Kohler on Audible. https://www.audible.com.au/pd/B0FL6ZKJYY?source_code=ASSORAP0511160007
+
+Listen to End Times Fascism by Naomi Klein, Astra Taylor on Audible. https://www.audible.com.au/pd/B0G532XJL6?source_code=ASSORAP0511160007
+
+Listen to The AGI Chronicles by Kevin Roose on Audible. https://www.audible.com.au/pd/B0GJRDLRCR?source_code=ASSORAP0511160007
+
+Listen to Empire of AI by Karen Hao on Audible. https://www.audible.com.au/pd/B0F38PHBPZ?source_code=ASSORAP0511160007
+
+Listen to The Singularity is Nearer by Ray Kurzweil on Audible. https://www.audible.com.au/pd/B0CW3GSJ4B?source_code=ASSORAP0511160007
+
 ## Phone Todo
 - [ ] Set up wallet
 	- [ ] Add ING Card
