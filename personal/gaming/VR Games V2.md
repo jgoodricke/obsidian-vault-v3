@@ -1,3 +1,35 @@
+ VR Mods to check out
+- Motion Controls
+	 - 7 Days to Die
+	 - Agent 64
+	 - Arx Fatalis
+	 - Alen Wake
+	 - Alien Isolation
+	 - Aliens vs Predator Classic
+	 - Aliens vs Predator 2
+	 - Amnesia the Dark Descent
+	 - AWAY: Journey to the Unexpected
+	 - Balatro
+	 - Battlefield 1942
+	 - Bioshock Remastered
+	 - Bioshock 2 Remastered
+	 - Bioshock Infinafe
+	 - Bomb Rush Cyberfunk
+	 - Borderlands GOTY Enhanced
+	 - Call of Duty (2003) (motion controls)
+	 - Call of Duty 4: Modern Warfare (2007)
+	 - controls)
+	- Call of Duty: Modern Warfare 2 Campaign Remastered (motion controls)
+	- Call of Juarez
+	- Content Warning
+	- Crysis
+	- Cyberpunk 2077
+	- Dark Souls
+ - Driving
+	 - Blur
+	 - Art of Ralley
+
+
 Playing Now
 - Journey of the Gods
 - Jedi Knight 2
