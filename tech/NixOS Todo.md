@@ -1,36 +1,63 @@
 ## Themes I like 
 https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - Official
-	- Retro 82
-	- Gruvbox
+	- Tokyo Night
+	- Tokyo Night Moon
+	- Catppuccin
 	- Lumon
+	- Ethereal
+	- Everforest
+	- Gruvbox
+	- Miasma
+	- Hackerman
+	- Osaka Jade
+	- Kanagawa
+	- Nord
+	- Matte Black
+	- Vantablack
+	- Ristretto
+	- Retro 82
+	- Flexoki Light
+	- Rose Pine
+	- Catppuccin Latte
+	- White
+	- *Jade Horse*
+	- *Last Horizon*
+	- *Lupine*
+	- *Solitude*
+	- *Starship*
 - Productivity
+	- **Monolith**
+	- **Sakura Mochi**
+	-  Hinterland?
 	- The Navigator
-	- Monolith
-	- Sakura Mochi
 	- *Boreal Prism*
 	- *Aqua Daydream*
 - Novelty
+	- **The Loop**
+	  - **Last Call**
 	- Event Horizon
-	- The Loop
-	  - Last Call
 	- *Sakura Vampire*
 - Fun
 	- Awakening
 	- Deckard
 	- City 783
 	- Phosphor-os
-	- C B R P N K D
-	- Neuromancer
-	- Aonagi
 	- Wayland Yutani
 	- Dune
 	- Dune Messiah
 	- Bloom Protocol
 	- The Black Pharaoh
+	- Kings
 	- *Underwater*
 	- *Distance*
+	- *Velum*
+	- *C B R P N K D*
+	- *Neuromancer*
+	- *Aonagi*
 ## NixOS TODO
+- [ ] Cut down on the number of themes.
+- [ ] Apply the hover state changes from Monolith to the other themes.
 - [ ] Add a performance flag, to disable animations.
 - [ ] Update The Loop Desktop backgrounds with those below:
 	- [ ] https://www.simonstalenhag.se/tftf.html
@@ -111,12 +138,7 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 		- [x] Re-apply the background color
 		- [x] Re-adde frosted glass effect.
 	- [ ] noir
-	- [ ] phosphor-os
-		- [ ] Add opache glass background.
-		- [ ] Re-add dividers to the waybar.
-		- [ ] Add the icon for the RAM and CPU usage, across all themes.
-		- [ ] Update the expand icon.
-		- [ ] Decrease the animation speed.
+	- [ ] *phosphor-os*
 	- [ ] pinup
 	- [x] retro-82
 	- [x] sakura-mochi
