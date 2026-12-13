@@ -1,2 +1,7 @@
 - [ ] Finish review of Homepage
+	- [ ] Fix font weight
+	- [ ] Add correct Logo
+	- [ ] Try to get the overlay effect for menu
+	- [ ] 
 - [ ] Add Favicon
+- [ ] Fix
