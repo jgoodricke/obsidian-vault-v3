@@ -61,10 +61,6 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - [ ] Add remaining The Loop Desktop backgrounds.
 - [ ] Add the Loop Desktop backgrounds from Simon Stalenhags unpublished works.
 - [ ] Add a performance flag, to disable animations.
-- [ ] Update The Loop Desktop backgrounds with those below:
-	- [ ] https://www.simonstalenhag.se/tftf.html
-	- [ ] https://www.simonstalenhag.se/tftl.html
-	- [ ] https://imgur.com/a/JxOff0y
 
 - [x] Fix The Loop theme.
 - [x] Apply Ghostty transparency from themes.i
