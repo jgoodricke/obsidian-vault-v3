@@ -2,8 +2,8 @@
 ## Player Character
 - Discrased noblemans son and budding mage, looking to start a new life in Skyrim and potentially seeking redemption through making name for himself.
 
-## Type of Game
-- Story-Driven
+## Type of Ga![[]]me
+- Story-Drive![[]]n
 - Action-RPG
 - Hypothermia Survival Game
 - Focus on Exploration

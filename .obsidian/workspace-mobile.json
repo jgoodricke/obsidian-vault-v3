@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "personal/gaming/Elder Scrolls/Skyrim/Skyrim Modlist.md",
+                "file": "personal/gaming/Epic Games Mobile Library.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Skyrim Modlist"
+              "title": "Epic Games Mobile Library"
             }
           },
           {
@@ -411,8 +411,7 @@
               "title": "New tab"
             }
           }
-        ],
-        "currentTab": 24
+        ]
       }
     ],
     "direction": "vertical"
@@ -442,7 +441,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "epic",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": true,
@@ -505,7 +504,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "tech/Professional Development/Rust/Rust Book.md",
+            "file": "job/webres/Carebridge/Meetings/2026-03-26 - Carebridge Meeting.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -550,7 +549,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -561,10 +559,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "8f3df682af045c8e",
+  "active": "53cbe7c3c9204bc0",
   "lastOpenFiles": [
-    "personal/gaming/VR Mods.md",
+    "job/webres/Carebridge/Meetings/2026-03-26 - Carebridge Meeting.md",
+    "job/webres/Carebridge/Meetings/2025-06-30 - CBR-182 - Catch Up.md",
+    "job/webres/Carebridge/Meetings/Cycle Catch-Up/2026-02-03.md",
     "personal/gaming/Elder Scrolls/Skyrim/Skyrim Modlist.md",
+    "personal/gaming/VR Mods.md",
     "job/webres/CybSec/Task Notes.md",
     "personal/gaming/Epic Games Mobile Library.md",
     "personal/gaming/VR Games V2.md",
@@ -586,9 +587,6 @@
     "AI/llm-prompts/pr.md",
     "AI/llm-prompts/AI Workflow.md",
     "Dioxus.md",
-    "job/webres/Carebridge/Meetings/Cycle Catch-Up/2026-11-12.md",
-    "job/webres/Carebridge/Task Notes/CBR-309 - Fix Cleared Values Reverting on Company, Facility and User Forms.md",
-    "job/webres/Carebridge/Task Notes/CBR-266 - Backfill all current private-bucket objects with GuardDuty.md",
     "job/webres/CybSec/Meetings",
     "job/webres/CybSec",
     "Legal/2026-07-19 Builders Dispute/intake form/supporting-photographs/9. External concrete paving cracks and separation from brickwork/frontyard-2.jpg",

@@ -26,10 +26,17 @@
 	- Content Warning
 	- Crysis
 	- Cyberpunk 2077
-	- Dark Souls
+	- Dark Souls 2
+	- Dead Space
+	- Dead Space 2
+	- Deus Ex: Human Revolution
+	- Dino Trauma
  - Driving
 	 - Blur
 	 - Art of Ralley
+ - Flight
+	 - Descent
+	 - Descent 2
 
 
 Playing Now
