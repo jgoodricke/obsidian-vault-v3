@@ -1,2 +1,7 @@
-- [ ] Finish review of Homepage
+- [x] Finish review of Homepage
+	- [x] Fix font weight
+	- [x] Try to get the overlay effect for menu
+- [ ] Code review and merge homepage.
 - [ ] Add Favicon
+- [ ] Fix
+- [ ] Add correct Logo

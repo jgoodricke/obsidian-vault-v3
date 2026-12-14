@@ -1,3 +1,7 @@
+a:7:{i:0;s:33:"anything-popup/anything-popup.php";i:1;s:26:"contact-form-add/forms.php";i:2;s:31:"custom-css-js/custom-css-js.php";i:3;s:51:"popup-anything-on-click/popup-anything-on-click.php";i:5;s:33:"slide-anything/slide-anything.php";i:7;s:17:"wp-2fa/wp-2fa.php";i:9;s:33:"wps-hide-login/wps-hide-login.php";}
+
+a:2:{i:0;s:31:"custom-css-js/custom-css-js.php";i:1;s:17:"wp-2fa/wp-2fa.php";}a
+
 ## Books to Check
 Listen to Artificial Intimacy by Sherry Turkle on Audible. https://www.audible.com.au/pd/B0H758ZHN3?source_code=ASSORAP0511160007
 
