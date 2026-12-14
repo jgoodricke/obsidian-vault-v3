@@ -29,15 +29,16 @@ https://github.com/OldJobobo/OldJobobo/blob/main/THEMES.md
 - Productivity
 	- **Monolith**
 	- **Sakura Mochi**
+	- **The Loop**
+	- **Last Call**
+	- Event Horizon
 	-  Hinterland?
-	- The Navigator
+	- The Navigator?
 	- *Boreal Prism*
 	- *Aqua Daydream*
-- Novelty
-	- **The Loop**
-	  - **Last Call**
-	- Event Horizon
+	- *Hana Nocturne*
 	- *Sakura Vampire*
+	- *Velum?*
 - Fun
 	- Awakening
 	- Deckard
