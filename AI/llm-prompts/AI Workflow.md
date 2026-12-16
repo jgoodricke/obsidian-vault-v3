@@ -1,4 +1,3 @@
-- DELETE THIS
 - Exploration: grill session
 - Exploration: research (optional)
 - Exploration: prototyping (optional)
@@ -13,9 +12,13 @@
 - QA: test locally
 - Code Review: human code review
 - Testing: Run CI
+- Testing: Remove any low value tests
 - Deploy: create PR
 - Deploy: review PR feedback
-- Testing: remove any low-value tests
+- Testing: remove any low-value tests (if required)
+- Finish: close br epic
 - Deploy: merge
 - Deploy: Review feedback
-- Testing: remove any low-value tests
+- Testing: remove any low-value tests (if required)
+- Finish: close br epic (if required)
+- Finish: Deploy to production
