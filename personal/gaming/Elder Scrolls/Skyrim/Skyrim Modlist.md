@@ -94,6 +94,15 @@ Redguard:
 - The Sigil Shop - Soul Proprietorship
 - Physical Collision VR (replace pseudo physical weapon collisions?)
 - Rebalanced Encounter Zones and Leveled Actors? Might conflict with Arena.
+- Performance Mods
+	- Faster Lighting
+	- Faster Cell Lookup
+	- Faster Load Screens
+	- Faster Decompression
+	- Faster Archives
+	- Faster Textures
+	- Faster Objects
+	- 
 
 # Wait for
 - Boats - Operational Animated Travel
