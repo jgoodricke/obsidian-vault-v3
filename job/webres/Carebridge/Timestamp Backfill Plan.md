@@ -108,6 +108,6 @@ Frontend files with date code: `BaseLayout`, `history-entry-facts`, `print-appli
 
 ## Not yet checked
 - Whether the sentinel `1970-01-01 00:00:01` default still works under a Sydney session.
-- Whether the `enquiries` and `enquiry_histories` triggers change derived statuses during the backfill.
+- Whether the `enquiries` and `enquiry_histories` triggers change derived statuses during the backfill.Wjw
 - Each `now()` call site and each frontend file. The tables are counts, not a reviewed list.
 - Whether `facilities.refreshed_at` is mixed at creation (its `CURRENT_TIMESTAMP` default writes UTC).
