@@ -1,4 +1,4 @@
-Check out Immich as an alternative to Google Phot
+Check out Immich as an alternative to Google Photos.
 # Todo
 Need to migrate comment replies.
 Need to replace existing comment system with new one (use created_by_id). 
