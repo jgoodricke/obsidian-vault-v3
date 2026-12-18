@@ -1,3 +1,10 @@
+- Axumn/Dioxus seperated.
+- Run server/client
+- Make sure hot reloading works
+- Make sure debugging still works
+
+
+
 Check out Immich as an alternative to Google Photos.
 # Todo
 Need to migrate comment replies.
