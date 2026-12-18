@@ -1,7 +1,11 @@
+Write a Linear ti
+
 - Axumn/Dioxus seperated.
 - Run server/client
 - Make sure hot reloading works
 - Make sure debugging still works
+
+Check the Axum Docs for guidance.
 
 
 
