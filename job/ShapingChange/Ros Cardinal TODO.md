@@ -2,7 +2,8 @@
 	- [x] Fix font weight
 	- [x] Try to get the overlay effect for menu
 - [x] Code review and merge homepage.
-- [ ] Deploy site to cloudflare
-- [ ] set up deployment pipeline from github.
+- [x] Deploy site to cloudflare
+- [x] set up deployment pipeline from github.
+- [ ] Fix font popping issue.
 - [ ] Add Favicon
 - [ ] Add correct Logo
