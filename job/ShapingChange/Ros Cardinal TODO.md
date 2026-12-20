@@ -5,6 +5,8 @@
 - [x] Deploy site to cloudflare
 - [x] set up deployment pipeline from github.
 - [ ] Fix font popping issue.
-	- [ ] Test each font to make sure it's close to the origina
+	- [ ] Test each font to make sure it's close to the original.
+- [ ] Code review font fix changes.
+- [ ] Code review Book changes.
 - [ ] Add Favicon
 - [ ] Add correct Logo
