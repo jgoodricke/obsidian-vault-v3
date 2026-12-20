@@ -1,7 +1,8 @@
 - [x] Finish review of Homepage
 	- [x] Fix font weight
 	- [x] Try to get the overlay effect for menu
-- [ ] Code review and merge homepage.
+- [x] Code review and merge homepage.
+- [ ] Deploy site to cloudflare
+- [ ] set up deployment pipeline from github.
 - [ ] Add Favicon
-- [ ] Fix
 - [ ] Add correct Logo
