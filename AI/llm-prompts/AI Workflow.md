@@ -10,6 +10,7 @@
 - Testing: generates QA plan
 - Testing: Add automated tests
 - QA: test locally
+- QA: Demo changes
 - Code Review: human code review
 - Testing: Run CI
 - Testing: Remove any low value tests
