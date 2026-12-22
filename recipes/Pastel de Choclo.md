@@ -1,5 +1,3 @@
-# Pastel de Choclo (Chilean Beef and Corn Pie)
-
 Serves 8.
 
 ## Ingredients
