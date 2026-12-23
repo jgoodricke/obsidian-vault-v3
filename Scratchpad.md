@@ -1,3 +1,4 @@
+## Questions from Lisa
 - *Schedule Mee*
 	- *Which Cloudflare features are turned on.*
 		- **Check with Alex**
@@ -10,7 +11,10 @@
 - *Do tools like Sentry, Snyk or CloudCheckr receive any client information?*
 	- They scan requests that would include client information, but none of that is retained.
 - *What do you use to scan the servers for vulnerabilities*
-	- We are using a WAF, TODO
+	- Carebridge
+		- We are using a WAF and GuardDuty.
+	- ScheduleMee
+		- Ask Alex
 - *How often do you scan the servers for vulnerabilities.* 
 	- Realtime
 - *Could you let me know what security is set up in AWS (for example, encryption, firewalls, threat detection (like GuardDuty), logging and who has access) for* 
