@@ -1,12 +1,15 @@
-a:7:{i:0;s:33:"anything-popup/anything-popup.php";i:1;s:26:"contact-form-add/forms.php";i:2;s:31:"custom-css-js/custom-css-js.php";i:3;s:51:"popup-anything-on-click/popup-anything-on-click.php";i:5;s:33:"slide-anything/slide-anything.php";i:7;s:17:"wp-2fa/wp-2fa.php";i:9;s:33:"wps-hide-login/wps-hide-login.php";}
-
-a:2:{i:0;s:31:"custom-css-js/custom-css-js.php";i:1;s:17:"wp-2fa/wp-2fa.php";}a
-
+Schedule Mee
+- Which Cloudflare features are turned on, and does Cloudflare store or log any client data? Is it all processed in Australia?
+- Is it monitored the same way as Carebridge, and is the code scanned for security issues?
+- Do tools like Sentry, Snyk or CloudCheckr receive any client information?
+- What do you use to scan the servers for vulnerabilities, and how often?
+    
+- Could you let me know what security is set up in AWS for Carebridge Connect and Schedule Mee? For example, encryption, firewalls, threat detection (like GuardDuty), logging and who has access. Is it the same for both platforms?
 ## Phone Todo
 - [ ] Set up wallet
 	- [ ] Add ING Card
 	- [ ] Add Woolworths Rewards card.
-	- [ ] Set up Termux
+- [ ] Set up Termux
 
 
 https://www.bobjane.com.au/products/pirelli-scorpion-235-55r19-101t-eco-ev-pio3564100
