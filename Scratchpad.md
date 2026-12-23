@@ -1,10 +1,21 @@
-Schedule Mee
-- Which Cloudflare features are turned on, and does Cloudflare store or log any client data? Is it all processed in Australia?
-- Is it monitored the same way as Carebridge, and is the code scanned for security issues?
+- Schedule Mee
+	- Which Cloudflare features are turned on.
+		- Check with Alex
+	- Does Cloudflare store or log any client data? 
+		- No
+	- Is it monitored the same way as Carebridge.
+	- Is the code scanned for security issues?
+		- Check with Alex
 - Do tools like Sentry, Snyk or CloudCheckr receive any client information?
-- What do you use to scan the servers for vulnerabilities, and how often?
-    
-- Could you let me know what security is set up in AWS for Carebridge Connect and Schedule Mee? For example, encryption, firewalls, threat detection (like GuardDuty), logging and who has access. Is it the same for both platforms?
+	- They scan requests that would include client information, but none of that is retained.
+- What do you use to scan the servers for vulnerabilities
+	- We are using a WAF
+- How often do you scan the servers for vulnerabilities. 
+	- Realtime
+- Could you let me know what security is set up in AWS (for example, encryption, firewalls, threat detection (like GuardDuty), logging and who has access) for 
+	- Carebridge Connect 
+	- Schedule Mee? 
+- Is it the same for both platforms?
 ## Phone Todo
 - [ ] Set up wallet
 	- [ ] Add ING Card
