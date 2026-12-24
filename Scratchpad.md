@@ -1,20 +1,20 @@
 ## Questions from Lisa
 - *Schedule Mee*
 	- *Which Cloudflare features are turned on.*
-		- **Check with Alex**
+		- **Ask Alex**
 	- *Does Cloudflare store or log any client data?* 
 		- No
 	- *Is it monitored the same way as Carebridge.*
-		- TODO
+		- **Ask Alex**
 	- *Is the code scanned for security issues?*
 		- You would need to check with the developers.
 - *Do tools like Sentry, Snyk or CloudCheckr receive any client information?*
 	- They scan requests that would include client information, but none of that is retained.
 - *What do you use to scan the servers for vulnerabilities*
-	- Carebridge
+	- *Carebridge*
 		- We are using a WAF and GuardDuty.
-	- ScheduleMee
-		- Ask Alex
+	- *ScheduleMee*
+		- **Ask Alex**
 - *How often do you scan the servers for vulnerabilities.* 
 	- Realtime
 - *Could you let me know what security is set up in AWS (for example, encryption, firewalls, threat detection (like GuardDuty), logging and who has access) for* 
@@ -23,8 +23,12 @@
 		- Firewall, 
 		- Encryption
 		- We also have application logging, but those logs are not retained and are deleted whenever a deployment occurs.
+	- Who has access to logging?
+		- ScheduleMee
+		- Carebridge
+			- Just myself, Alex and Rob.
 	- *Schedule Mee*
-		- **Check with Alex.**
+		- **Ask Alex.**
 - *Is it the same for both platforms?*
 	- No, they were set up independently so they don't have the same settings for both.
 ## Phone Todo
