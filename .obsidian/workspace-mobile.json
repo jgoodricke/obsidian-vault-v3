@@ -53,7 +53,10 @@
               "state": {
                 "file": "personal/Recurring Bills.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Recurring Bills"
@@ -262,20 +265,6 @@
             }
           },
           {
-            "id": "dde84347e15bfc10",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "tech/NixOS Todo.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NixOS Todo"
-            }
-          },
-          {
             "id": "25bda64141a2207d",
             "type": "leaf",
             "state": {
@@ -381,7 +370,10 @@
               "state": {
                 "file": "personal/gaming/VR Games V2.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "VR Games V2"
@@ -412,35 +404,21 @@
             }
           },
           {
-            "id": "0cefca38652ddd86",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AI/llm-prompts/Boon Review.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Boon Review"
-            }
-          },
-          {
             "id": "687bcc174b849234",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "personal/gaming/Epic Games Mobile Library.md",
+                "file": "AI/llm-prompts/Book Review.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Epic Games Mobile Library"
+              "title": "Book Review"
             }
           }
         ],
-        "currentTab": 28
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -588,19 +566,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "687bcc174b849234",
+  "active": "c5469b3ba01a6ea5",
   "lastOpenFiles": [
-    "AI/llm-prompts/Boon Review.md",
+    "personal/gaming/VR Games V2.md",
+    "AI/llm-prompts/Book Review.md",
+    "personal/gaming/Epic Games Mobile Library.md",
     "job/webres/Carebridge/Timestamp Backfill Plan.md",
     "AI/llm-prompts/feature-demo.md",
     "personal/gaming/Elder Scrolls/Skyrim/Skyrim Modlist.md",
-    "personal/gaming/Epic Games Mobile Library.md",
     "job/webres/Carebridge/Meetings/2026-03-26 - Carebridge Meeting.md",
     "job/webres/Carebridge/Meetings/2025-06-30 - CBR-182 - Catch Up.md",
     "job/webres/Carebridge/Meetings/Cycle Catch-Up/2026-02-03.md",
     "personal/gaming/VR Mods.md",
     "job/webres/CybSec/Task Notes.md",
-    "personal/gaming/VR Games V2.md",
     "Scratchpad.md",
     "vr gamsz.md",
     "personal/gaming/VR Games.md",

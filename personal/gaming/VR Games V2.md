@@ -29,8 +29,25 @@
 	- Dark Souls 2
 	- Dead Space
 	- Dead Space 2
+	- Dead Island
 	- Deus Ex: Human Revolution
 	- Dino Trauma
+	- Dishonoured
+	- Dishonoured 2
+	- Doom 2016
+	- Doom Eternal
+	- Dredge
+	- Dusk (team beef port)
+	- Dying Light
+	- Elden Ring
+	- Elderborn
+	- Far Cry 2 (motion controls)
+	- Far Cry 4
+	- Far Cry 5
+	- Far Cry 6
+	- Far Cry New Dawn
+	- Far Cry Primal
+	- Far Cry VR (motion controls)
  - Driving
 	 - Blur
 	 - Art of Ralley
